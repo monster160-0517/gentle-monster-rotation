@@ -28,7 +28,7 @@ STORES = {
     "하우스 서울": {
         "ID": "19CvEiqbhPqNpz2KzcBQh7vVaH40O_ZuR6MFYdw98c5Q",
         "DAY_TYPES": {
-            "평일": {"DB_GID": "738722894", "TO_GID": "410487706"},
+            "평일": {"DB_GID": "738722894", "TO_GID": "1937392609"},
             "주말": {"DB_GID": "0", "TO_GID": "2126973547"},
         },
     },
